@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "students": [
+    {
+      "student_id": "24/SCI01/089",
+      "full_name": "Stephanie",
+      "class_form": "CSC 303",
+      "gender": "Female",
+      "date_of_birth": "2006-05-10",
+      "scores": {}
+    }
+  ]
+}
